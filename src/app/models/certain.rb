@@ -1,0 +1,2 @@
+class Certain < ApplicationRecord
+end
